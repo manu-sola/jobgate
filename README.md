@@ -2,10 +2,7 @@
 
 Run several coding agents on one Mac without them overloading it. When two agents start a test suite or build at the same time, `jobgate` makes them take turns.
 
-```console
-$ jobgate run -- npm test
-jobgate: waiting, 1 ahead
-```
+![Two agents run their tests through jobgate. The second waits until the first finishes, then starts.](docs/demo.gif)
 
 macOS only. Needs Node.js 22.13 or later. No npm dependencies, no background service.
 
