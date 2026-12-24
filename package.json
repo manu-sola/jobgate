@@ -1,0 +1,16 @@
+{
+  "name": "jobgate",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Stops parallel coding agents from overloading your Mac: heavy tests and builds take turns.",
+  "bin": { "jobgate": "bin/jobgate.js" },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=22.13" },
+  "os": ["darwin"],
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js",
+    "bench": "node --disable-warning=ExperimentalWarning bench/bench.js"
+  },
+  "keywords": ["macos", "claude-code", "codex", "agents", "cli"],
+  "license": "MIT"
+}

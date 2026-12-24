@@ -1,0 +1,7 @@
+#!/usr/bin/env -S node --disable-warning=ExperimentalWarning
+import { main } from '../src/cli.js';
+
+main(process.argv.slice(2)).then(code => { process.exitCode = code; }, error => {
+  console.error(`jobgate: ${error.message}`);
+  process.exitCode = 1;
+});
